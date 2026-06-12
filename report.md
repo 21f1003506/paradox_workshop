@@ -1,4 +1,4 @@
-﻿# Orders Report
+# Orders Report
 
 Source table: clean_orders.csv
 Rows: 60
